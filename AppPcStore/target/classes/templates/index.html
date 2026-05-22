@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+	<!-- Compiled and minified CSS -->
+	   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+	   <!-- Compiled and minified JavaScript -->
+	   <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script> 
+    <title>User Profile</title>
+</head>
+<body>
+	<div class="container">
+	<nav>
+	   <div class="nav-wrapper">
+	    <a onclick = "location.href='/'" class="brand-logo">Logo</a>
+	     <ul id="nav-mobile" class="right hide-on-med-and-down">
+	       
+	       <li><a onclick = "location.href='/store'">Store</a></li>
+	       <li><a onclick = "location.href='/gestore'">Gestore</a></li>
+	     </ul>
+	   </div>
+	 </nav>
+    <h1>Negozio di personal computer da Carlo</h1>
+	<div>
+		Creare sul workbench una tabella di nome panini che rappresenta dei panini di un locale.
+		Il panino deve avere:
+		una stringa Nome,
+		una stringa ingredienti (in cui ogni ingrediente è separato da una virgola)
+		double prezzo
+		int pezzi_venduti 
+
+		Creare un programma java che chiede al gestore cosa vuole: se preme 1 vengono stampati tutti i panini della tabella (usare select) se preme 2 si può aggiungere un nuovo panino nella tabella, 3 può modificare il prezzo del panino dal nome, 4 può cancellare un panino dal nome, 0 per uscire
+
+
+		Creare un nuovo progetto SpringBoot di nome orologi. Il progetto deve includere i moduli di sprigweb, devtools, e thymleaf.
+		Nella cartella java main creare una classe orologio con i seguenti attributi.
+		Nome
+		Marca
+		Prezzo
+		Img
+		creare il costruttore
+		creare il metodo toString()
+		aggiungere i metodi getter and setter per ogni proprietà
+
+		creare una classe mycontroller che inzializza un arraylist di orologi
+		alla rotta (“/)  creare un metodo che crea due orologi, li aggiunge all’arraylist e li passa al model per la stampa.
+		Il metodo deve ritornare un template html dove vengono visualizzati i due orologi tramite le variabili thymleaf.
+
+		Creare un metodo che ritorni una pagina html come corso.html (dall’esempio) che istruisce un form che consente di aggiungere un nuovo orologio all’arraylist. questo form avrà una rotta nella proprietà action che verrà gestita nel mycontroller.
+		Nel mycontroller aggiungere il metodo di cattura dei dati del form e di aggiungere all’array. dovete inserire poi i bottoni per far si che un utente possa tornare alla pagina iniziale.
+
+		Trasformare la pagina che mostra gli orologi in maniera che sia un form dove è possibile selezionare uno o più orologi.
+
+
+		Creare un nuovo progetto SpringBoot di nome pcStore. Il progetto deve includere i moduli di sprigweb, devtools, e thymleaf.
+		Creare una classe pc (che rappresenta computer o laptop) con le seguenti proprietà:
+		. nome
+		. marca
+		. descrizione
+		. prezzo
+		. pezzi
+		.url (i link delle immagini potete usare immagini amazon)
+		Definire una classe controller
+		nella rotta(“/”) all’indirizzo localhost:8080
+
+		una porta al lato gestore e una al lato utente
+		la parte gestore da la possibilità di inserire un nuovo pc nell’arraylist 
+		una volta inserito viene mostrata una pagina col prodotto inserito e la possibilità di tornare alla pagina precedente
+		la parte utente permette di acquistare uno o più pc di un certo tipo e restituisce una pagina con il recap degli acquisti
+	
+		
+		
+		
+		</div>
+	
+	</div>
+	
+    
+    
+
+  
+    
+    
+    
+   
+   
+</body>
+</html>
